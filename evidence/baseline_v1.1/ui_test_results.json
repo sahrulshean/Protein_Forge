@@ -1,0 +1,157 @@
+{
+	"checks": [
+		{
+			"check": "Main scene opens the playable main menu",
+			"passed": true
+		},
+		{
+			"check": "Level select shows progression locks",
+			"passed": true
+		},
+		{
+			"check": "Map enters Level 1",
+			"passed": true
+		},
+		{
+			"check": "Keyboard selects a card and click places it",
+			"passed": true
+		},
+		{
+			"check": "Incorrect answer opens explanatory feedback and counts a mistake",
+			"passed": true
+		},
+		{
+			"check": "Retry keeps the board for repair",
+			"passed": true
+		},
+		{
+			"check": "Hint opens progressive guidance",
+			"passed": true
+		},
+		{
+			"check": "Reset button restores board without clearing history",
+			"passed": true
+		},
+		{
+			"check": "Native drag and drop inserts a bank card",
+			"passed": true
+		},
+		{
+			"check": "Completed Level 1 saves stars and unlocks Level 2",
+			"passed": true
+		},
+		{
+			"check": "Next Level button enters newly unlocked level",
+			"passed": true
+		},
+		{
+			"check": "Level 2 sequence can be solved through the interface",
+			"passed": true
+		},
+		{
+			"check": "Native slot-to-slot drag swaps the misplaced ER and Golgi",
+			"passed": true
+		},
+		{
+			"check": "Repaired Level 3 completes",
+			"passed": true
+		},
+		{
+			"check": "Navigation cannot interrupt an active cargo simulation",
+			"passed": true
+		},
+		{
+			"check": "Level 4 animated cargo simulation finishes and saves progress",
+			"passed": true
+		},
+		{
+			"check": "Level 5 animates separate Golgi cargo branches and completes all three destinations",
+			"passed": true
+		},
+		{
+			"check": "Level 6 accepts diagnosis plus repaired destination",
+			"passed": true
+		},
+		{
+			"check": "Integrated Level 7 can be diagnosed and repaired through the interface",
+			"passed": true
+		},
+		{
+			"check": "Completion returns to the fully unlocked level map",
+			"passed": true
+		},
+		{
+			"check": "Map opens Protein Archive",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 1 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 2 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 3 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 4 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 5 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 6 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 7 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 8 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Archive entry 9 is browsable",
+			"passed": true
+		},
+		{
+			"check": "Menu opens settings",
+			"passed": true
+		},
+		{
+			"check": "Sound setting toggles and persists",
+			"passed": true
+		},
+		{
+			"check": "Reduced-motion setting toggles and persists",
+			"passed": true
+		},
+		{
+			"check": "Cancelling reset keeps all progress",
+			"passed": true
+		},
+		{
+			"check": "UI progress and settings survive reload",
+			"passed": true
+		},
+		{
+			"check": "Fresh scene restores all previously unlocked levels",
+			"passed": true
+		},
+		{
+			"check": "Confirmed reset clears only the isolated QA progress",
+			"passed": true
+		}
+	],
+	"engine": "4.7.2-stable (official)",
+	"failed": 0,
+	"passed": 37,
+	"renderer": "X11",
+	"suite": "native_ui"
+}

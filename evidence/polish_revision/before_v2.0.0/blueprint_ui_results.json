@@ -1,0 +1,205 @@
+{
+	"checks": [
+		{
+			"check": "Bundled Roboto Condensed loads offline",
+			"passed": true
+		},
+		{
+			"check": "Main menu: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Help: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level map: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 1 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 1 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 1 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 1 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 2 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 2 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 2 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 2 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 3 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 3 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 3 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 3 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 4 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Incomplete board does not consume score",
+			"passed": true
+		},
+		{
+			"check": "Level 4 incomplete feedback: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Feedback modal blocks the underlying simulation button",
+			"passed": true
+		},
+		{
+			"check": "Level 4 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 4 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 4 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 5 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 5 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 5 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 5 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 6 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 6 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 6 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 6 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Level 7 initial: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 7 hint: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 7 completion: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Level 7 remains completable after redesign",
+			"passed": true
+		},
+		{
+			"check": "Archive 1: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 2: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 3: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 4: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 5: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 6: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 7: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 8: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive 9: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Archive next arrow changes the page",
+			"passed": true
+		},
+		{
+			"check": "Archive previous arrow changes the page",
+			"passed": true
+		},
+		{
+			"check": "Settings: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "Reset confirmation: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "4:3 window preserves the complete 16:9 design canvas",
+			"passed": true
+		}
+	],
+	"engine": "4.7.1-stable (official)",
+	"failed": 0,
+	"layout_problems": [],
+	"passed": 49,
+	"suite": "blueprint_ui"
+}

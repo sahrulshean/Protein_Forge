@@ -1,0 +1,58 @@
+{
+ "tool": "tests/perf_probe.gd",
+ "note": "Frame time di container: Xvfb + llvmpipe (rasterizer perangkat lunak), 1280x720, Godot 4.7.1. Bandingkan relatif saja; bukan FPS perangkat siswa.",
+ "before_v2.0.0": {
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "engine": "4.7.1-stable (official)",
+  "results": [
+   {
+    "avg_ms": 15.29,
+    "draw_calls": 49.0,
+    "nodes": 22.0,
+    "p95_ms": 19.93,
+    "screen": "menu idle"
+   },
+   {
+    "avg_ms": 29.98,
+    "draw_calls": 208.0,
+    "nodes": 105.0,
+    "p95_ms": 35.83,
+    "screen": "level 7 idle"
+   },
+   {
+    "avg_ms": 32.88,
+    "draw_calls": 327.0,
+    "nodes": 87.0,
+    "p95_ms": 45.36,
+    "screen": "level 5 cargo simulation"
+   }
+  ]
+ },
+ "after_v2.1.0": {
+  "adapter": "llvmpipe (LLVM 20.1.2, 256 bits)",
+  "engine": "4.7.1-stable (official)",
+  "results": [
+   {
+    "avg_ms": 13.24,
+    "draw_calls": 49.0,
+    "nodes": 23.0,
+    "p95_ms": 16.31,
+    "screen": "menu idle"
+   },
+   {
+    "avg_ms": 30.78,
+    "draw_calls": 210.0,
+    "nodes": 108.0,
+    "p95_ms": 37.38,
+    "screen": "level 7 idle"
+   },
+   {
+    "avg_ms": 32.6,
+    "draw_calls": 345.0,
+    "nodes": 93.0,
+    "p95_ms": 42.05,
+    "screen": "level 5 cargo simulation"
+   }
+  ]
+ }
+}

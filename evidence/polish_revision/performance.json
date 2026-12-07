@@ -1,0 +1,31 @@
+{
+	"engine": "4.7.1-stable (official)",
+	"note": "Diukur di container (Xvfb + rasterizer perangkat lunak). Bukan angka FPS perangkat siswa.",
+	"samples": [
+		{
+			"draw_calls_avg": 46.0,
+			"fps_avg": 29.6,
+			"nodes": 23.0,
+			"process_ms_avg": 571.74,
+			"screen": "menu idle",
+			"texture_mem_mb": 30.6
+		},
+		{
+			"draw_calls_avg": 112.0,
+			"fps_avg": 30.5,
+			"nodes": 68.0,
+			"process_ms_avg": 309.48,
+			"screen": "level 1 idle",
+			"texture_mem_mb": 28.1
+		},
+		{
+			"draw_calls_avg": 220.8,
+			"fps_avg": 32.0,
+			"nodes": 108.0,
+			"process_ms_avg": 46.26,
+			"screen": "level 7 cargo simulation",
+			"texture_mem_mb": 31.4
+		}
+	],
+	"video_adapter": "llvmpipe (LLVM 20.1.2, 256 bits)"
+}

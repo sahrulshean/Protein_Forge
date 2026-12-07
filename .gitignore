@@ -1,12 +1,20 @@
-.venv/
+# Godot 4+ specific ignores
 .godot/
-__pycache__/
-.pytest_cache/
-*.egg-info/
-build/
-dist/
-.coverage
-htmlcov/
-.env
-.env.*
-!.env.example
+/android/
+
+# Godot-specific ignores
+.import/
+export.cfg
+export_credentials.cfg
+export_presets.cfg
+
+# Imported translations (automatically generated from CSV files)
+*.translation
+
+# Mono-specific ignores
+.mono/
+data_*/
+mono_crash.*.json
+
+# Misc
+*.tmp

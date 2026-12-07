@@ -1,0 +1,53 @@
+{
+	"checks": [
+		{
+			"check": "1920x1080: design canvas stays 1280×720 (canvas_items + keep aspect)",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 menu: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 map: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 level_1: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 level_5: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 level_7: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 archive: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 report: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080 settings: all visible labels fit their allocated space and the viewport",
+			"passed": true
+		},
+		{
+			"check": "1920x1080: scaled click reaches the intended button",
+			"passed": true
+		},
+		{
+			"check": "1920x1080: 16:9 frame (1920, 1080) fills the window without distortion",
+			"passed": true
+		}
+	],
+	"engine": "4.7.1-stable (official)",
+	"failed": 0,
+	"layout_problems": [],
+	"passed": 11,
+	"window": "1920x1080"
+}

@@ -1,0 +1,492 @@
+{
+	"checks": [
+		{
+			"check": "L1 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L1 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L1 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L1 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L1 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L1 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L1 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L1 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L1 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L1 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L1 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L1 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L1 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L2 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L2 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L2 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L2 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L2 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L2 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L2 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L2 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L2 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L2 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L2 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L2 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L2 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L3 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L3 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L3 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L3 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L3 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L3 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L3 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L3 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L3 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L3 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L3 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L3 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L4 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L4 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L4 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L4 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L4 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L4 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L4 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L4 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L4 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L4 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L4 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L4 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L4 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L5 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L5 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L5 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L5 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L5 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L5 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L5 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L5 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L5 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L5 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L5 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L5 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L5 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L6 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L6 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L6 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L6 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L6 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L6 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L6 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L6 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L6 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L6 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L6 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L6 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L6 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "L7 initial state is not a completed answer",
+			"passed": true
+		},
+		{
+			"check": "L7 rejects invalid slot index",
+			"passed": true
+		},
+		{
+			"check": "L7 rejects unknown bank token",
+			"passed": true
+		},
+		{
+			"check": "L7 intended solution and diagnosis accepted",
+			"passed": true
+		},
+		{
+			"check": "L7 first correct run earns 100 and three stars",
+			"passed": true
+		},
+		{
+			"check": "L7 duplicate submit is idempotent",
+			"passed": true
+		},
+		{
+			"check": "L7 completed board cannot mutate",
+			"passed": true
+		},
+		{
+			"check": "L7 incomplete input is not penalized",
+			"passed": true
+		},
+		{
+			"check": "L7 complete wrong run counts one attempt and one mistake",
+			"passed": true
+		},
+		{
+			"check": "L7 progressive hints capped at three",
+			"passed": true
+		},
+		{
+			"check": "L7 reset preserves scoring history",
+			"passed": true
+		},
+		{
+			"check": "L7 successful retry applies mistake and hint penalties",
+			"passed": true
+		},
+		{
+			"check": "L7 detects a misplaced component at the correct slot",
+			"passed": true
+		},
+		{
+			"check": "Fixed route nodes cannot be moved",
+			"passed": true
+		},
+		{
+			"check": "Swapping ER and Golgi repairs Level 3",
+			"passed": true
+		},
+		{
+			"check": "Missing diagnosis does not consume attempts",
+			"passed": true
+		},
+		{
+			"check": "L6 uses one diagnosis and rejects an incorrect explanation",
+			"passed": true
+		},
+		{
+			"check": "L6 accepts corrected diagnosis plus destination",
+			"passed": true
+		},
+		{
+			"check": "L7 rejects extra diagnosis even with a repaired route",
+			"passed": true
+		},
+		{
+			"check": "L7 requires the exact three fault categories",
+			"passed": true
+		},
+		{
+			"check": "Score has a 40 point floor and one-star fallback",
+			"passed": true
+		},
+		{
+			"check": "A hint prevents three stars even without a mistake",
+			"passed": true
+		},
+		{
+			"check": "New progress unlocks only Level 1 and bounds are checked",
+			"passed": true
+		},
+		{
+			"check": "Locked levels cannot be recorded out of order",
+			"passed": true
+		},
+		{
+			"check": "L1 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L2 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L3 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L4 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L5 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L6 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "L7 progress can be saved sequentially",
+			"passed": true
+		},
+		{
+			"check": "All seven levels completed; no next level remains",
+			"passed": true
+		},
+		{
+			"check": "Replay cannot lower the best record",
+			"passed": true
+		},
+		{
+			"check": "Settings and progress save succeeds",
+			"passed": true
+		},
+		{
+			"check": "Progress and settings round-trip through JSON",
+			"passed": false
+		},
+		{
+			"check": "All pre-assessment answer keys are counted",
+			"passed": true
+		},
+		{
+			"check": "All post-assessment answer keys are counted",
+			"passed": true
+		},
+		{
+			"check": "Assessment can be saved independently",
+			"passed": true
+		},
+		{
+			"check": "First completed assessment is retained",
+			"passed": true
+		},
+		{
+			"check": "Assessment survives save/load",
+			"passed": false
+		},
+		{
+			"check": "Reset game progress preserves assessment",
+			"passed": false
+		},
+		{
+			"check": "Separate assessment reset works",
+			"passed": true
+		},
+		{
+			"check": "Reset clears progress and preserves settings",
+			"passed": false
+		},
+		{
+			"check": "Corrupt save falls back safely to a fresh game",
+			"passed": true
+		}
+	],
+	"engine": "4.7.1-stable (official)",
+	"failed": 4,
+	"passed": 117,
+	"suite": "puzzle_and_persistence"
+}
